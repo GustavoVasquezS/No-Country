@@ -1,0 +1,99 @@
+﻿Text,Sentiment,Source,Date/Time,User ID,Location,Confidence Score,year,month,day,hour,dayofweek,text_length,word_count,Text_ES,len_original,len_traducido
+I love this product!,,Twitter,2023-06-15 09:23:14,@user123,New York,,,,,,,20,4,¡Me encanta este producto!,20,26
+The service was terrible.,,Yelp Reviews,2023-06-15 11:45:32,user456,Los Angeles,,,,,,,25,4,El servicio fue terrible.,25,25
+This movie is amazing!,,IMDb,2023-06-15 14:10:22,moviefan789,London,,,,,,,22,4,¡Esta película es increíble!,22,28
+I'm so disappointed with their customer support.,,Online Forum,2023-06-15 17:35:11,forumuser1,Toronto,,,,,,,48,7,Estoy muy decepcionado con su atención al cliente.,48,50
+Just had the best meal of my life!,,TripAdvisor,2023-06-16 08:50:59,foodie22,Paris,,,,,,,34,8,¡Acabo de tener la mejor comida de mi vida!,34,43
+The quality of this product is subpar.,,Amazon Reviews,2023-06-16 10:15:27,shopper123,San Francisco,,,,,,,38,7,La calidad de este producto es deficiente.,38,42
+I can't stop listening to this song. It's incredible!,,Spotify,2023-06-16 13:40:18,musiclover456,Berlin,,,,,,,53,9,No puedo dejar de escuchar esta canción. ¡Es increíble!,53,55
+Their website is so user-friendly. Love it!,,Website Testimonial,2023-06-16 16:05:36,testimonialuser1,Sydney,,,,,,,43,7,Su sitio web es muy fácil de usar. ¡Me encanta!,43,47
+I loved the movie! It was fantastic!,,IMDb,2023-07-02 09:12:34,user123,New York,,,,,,,36,7,¡Me encantó la película! ¡Fue fantástico!,36,41
+The customer service was terrible.,,Yelp Reviews,2023-07-02 10:45:21,user456,Los Angeles,,,,,,,34,5,El servicio al cliente fue terrible.,34,36
+This book made me feel inspired. Highly recommended!,,Goodreads,2023-07-02 12:34:56,bookworm789,London,,,,,,,52,8,Este libro me hizo sentir inspirado. ¡Muy recomendado!,52,54
+I'm extremely disappointed with their product quality.,,Online Store,2023-07-02 15:21:43,shopper789,San Francisco,,,,,,,54,7,Estoy extremadamente decepcionado con la calidad de su producto.,54,64
+Just had the most amazing vacation! I can't wait to go back.,,TripAdvisor,2023-07-02 18:01:23,travelenthusiast1,Sydney,,,,,,,60,12,¡Acabo de pasar las vacaciones más increíbles! No puedo esperar a volver.,60,73
+The food at this restaurant was awful. Never going back again!,,Zomato,2023-07-02 20:45:37,foodlover123,Mumbai,,,,,,,62,11,La comida en este restaurante era horrible. ¡Nunca más volveré!,62,63
+I can't stop listening to this song. It's my new favorite!,,Spotify,2023-07-03 09:17:52,musiclover789,Berlin,,,,,,,58,11,No puedo dejar de escuchar esta canción. ¡Es mi nuevo favorito!,58,63
+Their website is so confusing and poorly designed.,,Website Review,2023-07-03 11:59:18,user789,Toronto,,,,,,,50,8,Su sitio web es muy confuso y está mal diseñado.,50,48
+I had an incredible experience at the theme park. So much fun!,,Trip Report,2023-07-03 14:40:05,thrillseeker1,Orlando,,,,,,,62,12,Tuve una experiencia increíble en el parque temático. ¡Muy divertido!,62,69
+The product arrived damaged. Very disappointed.,,Online Store,2023-07-03 17:25:09,buyer123,Chicago,,,,,,,47,6,El producto llegó dañado. Muy decepcionado.,47,43
+The concert was absolutely breathtaking. Best performance ever!,,Event Review,2023-07-03 20:15:33,musicfan456,Paris,,,,,,,63,8,El concierto fue absolutamente impresionante. ¡La mejor actuación de todos los tiempos!,63,87
+I had a terrible experience with their customer support.,,Online Chat,2023-07-04 08:32:41,user1234,Sydney,,,,,,,56,9,Tuve una experiencia terrible con su atención al cliente.,56,57
+This movie is a masterpiece! I was blown away.,,IMDb,2023-07-04 14:05:27,cinephile789,Los Angeles,,,,,,,46,9,¡Esta película es una obra maestra! Me quedé impresionado.,46,58
+The customer service at this store is top-notch.,,Yelp Reviews,2023-07-04 16:35:19,shopper456,New York,,,,,,,48,8,El servicio al cliente en esta tienda es de primera.,48,52
+I'm disappointed with the ending of this book. It fell flat.,,Goodreads,2023-07-04 19:18:53,booklover123,London,,,,,,,60,11,Estoy decepcionado con el final de este libro. Cayó de bruces.,60,62
+The product I received was damaged. Unacceptable.,,Online Store,2023-07-04 21:52:41,buyer789,San Francisco,,,,,,,49,7,El producto que recibí estaba dañado. Inaceptable.,49,50
+Just had the worst flight experience. Delayed and rude staff.,,Airline Review,2023-07-05 09:10:15,traveler456,Sydney,,,,,,,61,10,Acabo de tener la peor experiencia de vuelo. Personal retrasado y grosero.,61,74
+The hotel stay was absolutely amazing! Luxury at its finest.,,TripAdvisor,2023-07-05 12:30:08,traveladdict1,Paris,,,,,,,60,10,¡La estancia en el hotel fue absolutamente increíble! Lujo en su máxima expresión.,60,82
+The food at this restaurant was outstanding. Highly recommended!,,Zomato,2023-07-05 15:45:32,foodie789,Mumbai,,,,,,,64,9,La comida en este restaurante fue excelente. ¡Muy recomendado!,64,62
+This playlist is my go-to for workouts. Energizing and motivating!,,Spotify,2023-07-05 18:20:17,gymrat123,Berlin,,,,,,,66,10,Esta lista de reproducción es mi opción para hacer ejercicio. ¡Energizante y motivador!,66,87
+I had a frustrating experience navigating through their website.,,Website Review,2023-07-05 21:05:44,user987,Toronto,,,,,,,64,9,Tuve una experiencia frustrante al navegar por su sitio web.,64,60
+The roller coaster ride was thrilling! Heart-pounding excitement!,,Theme Park Review,2023-07-06 08:48:39,thrillseeker2,Orlando,,,,,,,65,8,¡El viaje en la montaña rusa fue emocionante! ¡Emoción trepidante!,65,66
+The product I ordered never arrived. Terrible service.,,Online Store,2023-07-06 11:25:56,customer123,Chicago,,,,,,,54,8,El producto que pedí nunca llegó. Pésimo servicio.,54,50
+I can't get enough of this band. Their music is incredible!,,Music Review,2023-07-06 14:15:23,musiclover987,London,,,,,,,59,11,No puedo tener suficiente de esta banda. ¡Su música es increíble!,59,65
+I had a great chat with their customer support. Helpful and friendly.,,Online Chat,2023-07-06 17:02:11,user7890,Sydney,,,,,,,69,12,Tuve una gran charla con su atención al cliente. Servicial y amigable.,69,70
+This restaurant has the most delicious food. I can't wait to go back!,,TripAdvisor,2023-07-09 09:12:54,foodie123,Paris,,,,,,,69,13,Este restaurante tiene la comida más deliciosa. ¡No puedo esperar a volver!,69,75
+The product I purchased broke within a week. Poor quality.,,Online Store,2023-07-09 11:45:32,shopper246,Los Angeles,,,,,,,58,10,El producto que compré se rompió en una semana. Mala calidad.,58,61
+This book is thought-provoking and beautifully written. Highly recommended!,,Goodreads,2023-07-09 14:23:18,bookworm567,London,,,,,,,75,9,Este libro invita a la reflexión y está bellamente escrito. ¡Muy recomendado!,75,77
+The customer service at this store is exceptional. They went above and beyond.,,Retail Store,2023-07-09 17:05:46,shopper7890,New York,,,,,,,78,13,El servicio al cliente en esta tienda es excepcional. Hicieron todo lo posible.,78,79
+I had a terrible experience with their technical support. No resolution.,,Online Helpdesk,2023-07-09 19:40:27,user9876,San Francisco,,,,,,,72,11,Tuve una experiencia terrible con su soporte técnico. Sin resolución.,72,69
+The live concert was electrifying! The band's energy was contagious.,,Event Review,2023-07-10 08:50:13,musiclover7890,Sydney,,,,,,,68,10,¡El concierto en vivo fue electrizante! La energía de la banda era contagiosa.,68,78
+I'm disappointed with the food at this restaurant. It was tasteless.,,Zomato,2023-07-10 11:32:59,foodcritic123,Mumbai,,,,,,,68,11,Estoy decepcionado con la comida de este restaurante. Fue de mal gusto.,68,71
+This song always puts me in a good mood. It's my go-to feel-good track!,,Spotify,2023-07-10 14:20:05,playlistlover456,Berlin,,,,,,,71,14,Esta canción siempre me pone de buen humor. ¡Es mi tema favorito para sentirme bien!,71,84
+The website is slow and unresponsive. Difficult to navigate.,,Website Review,2023-07-10 17:15:22,user24680,Toronto,,,,,,,60,9,El sitio web es lento y no responde. Difícil de navegar.,60,56
+The roller coaster ride was exhilarating! Pure adrenaline rush!,,Theme Park Review,2023-07-10 20:02:37,thrillseeker789,Orlando,,,,,,,63,9,¡El viaje en la montaña rusa fue emocionante! ¡Pura adrenalina!,63,63
+The product I ordered arrived damaged. Very disappointed with the packaging.,,Online Store,2023-07-11 08:40:51,buyer7890,Chicago,,,,,,,76,11,El producto que pedí llegó dañado. Muy decepcionado con el embalaje.,76,68
+I'm captivated by this band's unique sound. They're a breath of fresh air!,,Music Review,2023-07-11 11:22:17,musicfan567,London,,,,,,,74,13,Estoy cautivado por el sonido único de esta banda. ¡Son un soplo de aire fresco!,74,80
+The customer support was quick to respond and resolved my issue. Impressed!,,Online Chat,2023-07-11 14:18:42,user123456,Sydney,,,,,,,75,12,El servicio de atención al cliente respondió rápidamente y resolvió mi problema. ¡Impresionado!,75,95
+This restaurant has the best food. I highly recommend it!,,Yelp Reviews,2023-07-11 17:30:15,foodie246,Los Angeles,,,,,,,57,10,Este restaurante tiene la mejor comida. ¡Lo recomiendo mucho!,57,61
+The plot of this movie is confusing and hard to follow.,,IMDb,2023-07-11 20:15:42,moviegoer789,London,,,,,,,55,11,La trama de esta película es confusa y difícil de seguir.,55,57
+I'm addicted to this game. It's so much fun!,,Gaming Forum,2023-07-12 09:05:59,gamer123,New York,,,,,,,44,9,Soy adicto a este juego. ¡Es muy divertido!,44,43
+The customer service at this hotel was terrible. Avoid at all costs.,,Travel Website,2023-07-12 11:45:27,traveler246,Paris,,,,,,,68,12,El servicio al cliente en este hotel fue terrible. Evitar a toda costa.,68,71
+This book bored me to tears. I couldn't finish it.,,Goodreads,2023-07-12 14:30:18,bookworm246,San Francisco,,,,,,,50,10,Este libro me aburrió hasta las lágrimas. No pude terminarlo.,50,61
+I'm impressed with the sound quality of these headphones. Excellent!,,Online Store,2023-07-12 17:10:36,audiophile789,Berlin,,,,,,,68,10,Estoy impresionado con la calidad del sonido de estos auriculares. ¡Excelente!,68,78
+The website design is sleek and user-friendly. Easy to navigate.,,Website Testimonial,2023-07-13 08:50:59,testimonialuser2,Sydney,,,,,,,64,10,El diseño del sitio web es elegante y fácil de usar. Fácil de navegar.,64,70
+I had a terrible experience with their delivery service. Late and unprofessional.,,Online Store,2023-07-13 11:25:27,shopper4567,Chicago,,,,,,,81,12,Tuve una experiencia terrible con su servicio de entrega. Tarde y poco profesional.,81,83
+The concert was mind-blowing! The band knows how to put on a show.,,Event Review,2023-07-13 14:05:42,musiclover1234,Paris,,,,,,,66,13,¡El concierto fue alucinante! La banda sabe cómo montar un espectáculo.,66,71
+I'm extremely disappointed with the customer support. No resolution.,,Online Chat,2023-07-13 16:35:19,user98765,Toronto,,,,,,,68,9,Estoy extremadamente decepcionado con la atención al cliente. Sin resolución.,68,77
+The hotel staff were rude and unprofessional. Terrible customer service.,,Hotel Review,2023-07-17 08:50:13,traveler789,Paris,,,,,,,72,10,El personal del hotel fue grosero y poco profesional. Pésimo servicio al cliente.,72,81
+The food at this restaurant was mediocre. Nothing special.,,Zomato,2023-07-17 11:32:59,foodlover2468,Mumbai,,,,,,,58,9,La comida en este restaurante era mediocre. Nada especial.,58,58
+This song always puts me in a nostalgic mood. It reminds me of good times.,,Spotify,2023-07-17 14:20:05,nostalgiacat123,Berlin,,,,,,,74,15,Esta canción siempre me pone de un humor nostálgico. Me recuerda a buenos tiempos.,74,82
+The website loading speed is frustratingly slow. Needs improvement.,,Website Review,2023-07-17 17:15:22,user12345,Toronto,,,,,,,67,9,La velocidad de carga del sitio web es frustrantemente lenta. Necesita mejoras.,67,79
+The food at this cafe exceeded my expectations. Absolutely delicious!,,Food Blog,2023-07-13 19:18:53,foodlover246,Mumbai,,,,,,,69,10,La comida en este café superó mis expectativas. ¡Absolutamente delicioso!,69,73
+I'm disappointed with the ending of this TV show. It left too many unanswered questions.,,TV Show Review,2023-07-14 08:32:41,tvfan123,Los Angeles,,,,,,,88,15,Estoy decepcionado con el final de este programa de televisión. Dejó demasiadas preguntas sin respuesta.,88,104
+This album is a masterpiece. Every song is a work of art!,,Music Review,2023-07-14 11:05:27,musicenthusiast1,London,,,,,,,57,12,Este álbum es una obra maestra. ¡Cada canción es una obra de arte!,57,66
+The website layout is cluttered and confusing. Difficult to find information.,,Website Review,2023-07-14 14:40:05,user2468,Sydney,,,,,,,77,11,El diseño del sitio web es desordenado y confuso. Difícil encontrar información.,77,80
+The roller coaster at this theme park is a thrilling experience. A must-try!,,Theme Park Review,2023-07-14 17:25:09,thrillseeker3,Orlando,,,,,,,76,13,La montaña rusa de este parque temático es una experiencia emocionante. ¡Hay que probarlo!,76,90
+The product I ordered never arrived. Poor customer service.,,Online Store,2023-07-15 08:50:13,buyer1234,Chicago,,,,,,,59,9,El producto que pedí nunca llegó. Mal servicio al cliente.,59,58
+I'm in awe of this artist's talent. Their paintings are breathtaking!,,Art Review,2023-07-15 12:30:08,artlover123,Paris,,,,,,,69,11,Estoy asombrado por el talento de este artista. ¡Sus pinturas son impresionantes!,69,81
+The food at this restaurant was disappointing. Not worth the price.,,Zomato,2023-07-15 15:45:32,foodcritic246,Mumbai,,,,,,,67,11,La comida en este restaurante fue decepcionante. No vale el precio.,67,67
+This playlist is perfect for relaxation. Soothing and calming!,,Spotify,2023-07-15 18:20:17,relaxmusiclover,Berlin,,,,,,,62,9,Esta lista de reproducción es perfecta para relajarse. ¡Calmante y calmante!,62,76
+The website navigation is smooth and intuitive. I found what I needed quickly.,,Website Testimonial,2023-07-15 21:05:44,happyuser123,Toronto,,,,,,,78,13,La navegación del sitio web es fluida e intuitiva. Encontré lo que necesitaba rápidamente.,78,90
+The ride on this cruise ship was an unforgettable experience. I loved every moment!,,Travel Blog,2023-07-16 09:12:54,travelenthusiast2,Sydney,,,,,,,83,14,El paseo en este crucero fue una experiencia inolvidable. ¡Me encantó cada momento!,83,83
+The product I received was of poor quality. It broke after a few uses.,,Online Store,2023-07-16 11:45:32,shopper567,Los Angeles,,,,,,,70,14,El producto que recibí fue de mala calidad. Se rompió después de algunos usos.,70,78
+This book kept me hooked from start to finish. A captivating read!,,Goodreads,2023-07-16 14:23:18,bookworm7890,London,,,,,,,66,12,Este libro me mantuvo enganchado de principio a fin. ¡Una lectura cautivadora!,66,78
+The customer service at this store is outstanding. They truly care about their customers.,,Retail Store,2023-07-16 17:05:46,happyshopper1,New York,,,,,,,89,14,El servicio al cliente en esta tienda es excepcional. Realmente se preocupan por sus clientes.,89,94
+I had a frustrating experience with their technical support. No resolution provided.,,Online Helpdesk,2023-07-16 19:40:27,user98765,San Francisco,,,,,,,84,12,Tuve una experiencia frustrante con su soporte técnico. No se proporcionó resolución.,84,85
+The hotel staff were rude and unprofessional. Terrible customer service.,,Hotel Review,2023-07-17 08:50:13,traveler789,Paris,,,,,,,72,10,El personal del hotel fue grosero y poco profesional. Pésimo servicio al cliente.,72,81
+The food at this restaurant was mediocre. Nothing special.,,Zomato,2023-07-17 11:32:59,foodlover2468,Mumbai,,,,,,,58,9,La comida en este restaurante era mediocre. Nada especial.,58,58
+This song always puts me in a nostalgic mood. It reminds me of good times.,,Spotify,2023-07-17 14:20:05,nostalgiacat123,Berlin,,,,,,,74,15,Esta canción siempre me pone de un humor nostálgico. Me recuerda a buenos tiempos.,74,82
+The website loading speed is frustratingly slow. Needs improvement.,,Website Review,2023-07-17 17:15:22,user12345,Toronto,,,,,,,67,9,La velocidad de carga del sitio web es frustrantemente lenta. Necesita mejoras.,67,79
+I love this product!,,Twitter,2023-06-15 09:23:14,@user123,New York,,,,,,,20,4,¡Me encanta este producto!,20,26
+The service was terrible.,,Yelp Reviews,2023-06-15 11:45:32,user456,Los Angeles,,,,,,,25,4,El servicio fue terrible.,25,25
+This movie is amazing!,,IMDb,2023-06-15 14:10:22,moviefan789,London,,,,,,,22,4,¡Esta película es increíble!,22,28
+I'm so disappointed with their customer support.,,Online Forum,2023-06-15 17:35:11,forumuser1,Toronto,,,,,,,48,7,Estoy muy decepcionado con su atención al cliente.,48,50
+Just had the best meal of my life!,,TripAdvisor,2023-06-16 08:50:59,foodie22,Paris,,,,,,,34,8,¡Acabo de tener la mejor comida de mi vida!,34,43
+The quality of this product is subpar.,,Amazon Reviews,2023-06-16 10:15:27,shopper123,San Francisco,,,,,,,38,7,La calidad de este producto es deficiente.,38,42
+I can't stop listening to this song. It's incredible!,,Spotify,2023-06-16 13:40:18,musiclover456,Berlin,,,,,,,53,9,No puedo dejar de escuchar esta canción. ¡Es increíble!,53,55
+Their website is so user-friendly. Love it!,,Website Testimonial,2023-06-16 16:05:36,testimonialuser1,Sydney,,,,,,,43,7,Su sitio web es muy fácil de usar. ¡Me encanta!,43,47
+I loved the movie! It was fantastic!,,IMDb,2023-07-02 09:12:34,user123,New York,,,,,,,36,7,¡Me encantó la película! ¡Fue fantástico!,36,41
+The customer service was terrible.,,Yelp Reviews,2023-07-02 10:45:21,user456,Los Angeles,,,,,,,34,5,El servicio al cliente fue terrible.,34,36
+This book made me feel inspired. Highly recommended!,,Goodreads,2023-07-02 12:34:56,bookworm789,London,,,,,,,52,8,Este libro me hizo sentir inspirado. ¡Muy recomendado!,52,54
+I'm extremely disappointed with their product quality.,,Online Store,2023-07-02 15:21:43,shopper789,San Francisco,,,,,,,54,7,Estoy extremadamente decepcionado con la calidad de su producto.,54,64
+Just had the most amazing vacation! I can't wait to go back.,,TripAdvisor,2023-07-02 18:01:23,travelenthusiast1,Sydney,,,,,,,60,12,¡Acabo de pasar las vacaciones más increíbles! No puedo esperar a volver.,60,73
+The food at this restaurant was awful. Never going back again!,,Zomato,2023-07-02 20:45:37,foodlover123,Mumbai,,,,,,,62,11,La comida en este restaurante era horrible. ¡Nunca más volveré!,62,63
+I can't stop listening to this song. It's my new favorite!,,Spotify,2023-07-03 09:17:52,musiclover789,Berlin,,,,,,,58,11,No puedo dejar de escuchar esta canción. ¡Es mi nuevo favorito!,58,63
+Their website is so confusing and poorly designed.,,Website Review,2023-07-03 11:59:18,user789,Toronto,,,,,,,50,8,Su sitio web es muy confuso y está mal diseñado.,50,48
+I had an incredible experience at the theme park. So much fun!,,Trip Report,2023-07-03 14:40:05,thrillseeker1,Orlando,,,,,,,62,12,Tuve una experiencia increíble en el parque temático. ¡Muy divertido!,62,69
+,,,,,,,,,,,,0,0,,0,0
+,,,,,,,,,,,,0,0,,0,0
